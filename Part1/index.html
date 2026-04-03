@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory System (TypeScript)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Inventory Management System</h1>
+
+  <div id="message"></div>
+
+  <div class="form">
+    <input type="text" id="itemId" placeholder="Item ID (唯一)">
+    <input type="text" id="itemName" placeholder="Item Name">
+    <input type="text" id="category" placeholder="Category">
+    <input type="number" id="quantity" placeholder="Quantity">
+    <input type="number" id="price" placeholder="Price">
+    <input type="text" id="supplierName" placeholder="Supplier">
+    <input type="text" id="stockStatus" placeholder="In Stock/Low/Out">
+    <input type="text" id="isPopular" placeholder="Yes/No">
+    <textarea id="comment" placeholder="Comment (可选)"></textarea>
+
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="updateItem()">Update by Name</button>
+    <button onclick="deleteItem()">Delete by Name</button>
+  </div>
+
+  <div class="search">
+    <input type="text" id="searchName" placeholder="Search by Name">
+    <button onclick="searchItem()">Search</button>
+    <button onclick="showAll()">Show All</button>
+    <button onclick="showPopular()">Show Popular</button>
+  </div>
+
+  <div id="itemList"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
